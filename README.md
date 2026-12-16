@@ -18,7 +18,7 @@ Data stays in the browser on the device (localStorage). Nothing is sent anywhere
 |---|---|
 | `index.html` | The built app (generated, don't edit by hand) |
 | `sw.js` | Offline support (generated) |
-| `manifest.webmanifest`, `*.png` | Home-screen install and icons |
+| `manifest.webmanifest`, `*.png` | Home-screen install and icons (drawn from `src/icon.svg`) |
 | `src/app.jsx` | The app source; edit this |
 | `src/index.template.html` | Page shell the build fills in |
 | `build.mjs` | Build script |

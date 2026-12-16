@@ -2,7 +2,7 @@
 // The page itself is fetched fresh when there's signal (so updates show up straight away),
 // falling back to the cached copy after 3 seconds or when offline.
 const CACHE = "bid-o-matic-__VERSION__";
-const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
+const ASSETS = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png?v=2", "./icon-192.png?v=2", "./icon-512.png?v=2"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
